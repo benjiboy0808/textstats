@@ -19,6 +19,12 @@ class TextStatsTests(unittest.TestCase):
     def test_average_word_length(self):
         self.assertAlmostEqual(average_word_length("cat dog bird"), 3.3333, places=3)
 
+    def test_empty_string(self):
+        self.assertEqual(word_count(""), 0)
+        self.assertEqual(char_count(""), 0)
+        self.assertEqual(sentence_count(""), 0)
+        self.assertEqual(average_word_length(""), 0.0)
+
 
 if __name__ == "__main__":
     unittest.main()
